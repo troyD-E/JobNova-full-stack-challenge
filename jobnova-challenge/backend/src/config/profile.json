@@ -1,0 +1,23 @@
+{
+  "name": "Your Name",
+  "email": "your@email.com",
+  "phone": "555-555-5555",
+  "resume": "./resume.pdf",
+  "workExperience": [
+    {
+      "title": "Software Engineer",
+      "company": "Your Company",
+      "years": "2+ years"
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor's Degree",
+      "school": "Your University"
+    }
+  ],
+  "preferences": {
+    "keywords": ["software engineer", "developer", "frontend"],
+    "location": "remote"
+  }
+}

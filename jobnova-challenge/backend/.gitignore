@@ -1,0 +1,13 @@
+
+# Playwright
+node_modules/
+/sessions/
+/applications.json
+/resume.pdf
+/.env
+/.env.*
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
